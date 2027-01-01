@@ -1,0 +1,10 @@
+{
+  "$schema":"https://json.schemastore.org/wrangler",
+  "name":"242-pronostics-api",
+  "main":"worker.js",
+  "compatibility_date":"2026-12-17",
+  "compatibility_flags":["nodejs_compat"],
+  "vars":{"ENVIRONMENT":"production"},
+  "d1_databases":[{"binding":"DB","database_name":"242-pronostics-db","database_id":"1d3486ac-745b-4c9e-a5b2-594e80d15386"}],
+  "assets":{"directory":"./dist","binding":"ASSETS","not_found_handling":"single-page-application","run_worker_first":["/api/*"]}
+}
