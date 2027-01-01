@@ -1,0 +1,150 @@
+{
+  "name": "DataSource",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "title": "Nom"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "api",
+        "dataset",
+        "webhook",
+        "manual"
+      ],
+      "default": "api",
+      "title": "Type"
+    },
+    "url": {
+      "type": "string",
+      "title": "URL"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "functional",
+        "partial",
+        "unavailable",
+        "inactive"
+      ],
+      "default": "inactive",
+      "title": "Statut"
+    },
+    "priority": {
+      "type": "number",
+      "default": 50,
+      "title": "Priorit\u00e9"
+    },
+    "data_provided": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "default": [],
+      "title": "Donn\u00e9es fournies"
+    },
+    "competitions_covered": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "default": [],
+      "title": "Comp\u00e9titions couvertes"
+    },
+    "live_available": {
+      "type": "boolean",
+      "default": false,
+      "title": "Live disponible"
+    },
+    "history_available": {
+      "type": "boolean",
+      "default": false,
+      "title": "Historique disponible"
+    },
+    "advanced_stats_available": {
+      "type": "boolean",
+      "default": false,
+      "title": "Statistiques avanc\u00e9es"
+    },
+    "rate_limit": {
+      "type": "string",
+      "default": "",
+      "title": "Limite de requ\u00eates"
+    },
+    "license": {
+      "type": "string",
+      "default": "",
+      "title": "Licence"
+    },
+    "terms": {
+      "type": "string",
+      "default": "",
+      "title": "Conditions d'utilisation"
+    },
+    "last_sync": {
+      "type": "string",
+      "format": "date-time",
+      "title": "Derni\u00e8re synchronisation"
+    },
+    "last_success": {
+      "type": "string",
+      "format": "date-time",
+      "title": "Derni\u00e8re r\u00e9ponse r\u00e9ussie"
+    },
+    "error_count": {
+      "type": "number",
+      "default": 0,
+      "title": "Nombre d'erreurs"
+    },
+    "active": {
+      "type": "boolean",
+      "default": false,
+      "title": "Actif"
+    },
+    "requires_api_key": {
+      "type": "boolean",
+      "default": true,
+      "title": "Cl\u00e9 API requise"
+    },
+    "secret_name": {
+      "type": "string",
+      "default": "",
+      "title": "Nom du secret"
+    },
+    "notes": {
+      "type": "string",
+      "default": "",
+      "title": "Notes"
+    }
+  },
+  "required": [
+    "name",
+    "type",
+    "url",
+    "status"
+  ],
+  "rls": {
+    "read": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}

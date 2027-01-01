@@ -1,0 +1,62 @@
+{
+  "name": "Team",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "title": "Nom"
+    },
+    "country": {
+      "type": "string",
+      "default": "",
+      "title": "Pays"
+    },
+    "logo": {
+      "type": "string",
+      "default": "",
+      "title": "Logo"
+    },
+    "competition_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "default": [],
+      "title": "Comp\u00e9titions"
+    },
+    "source_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "default": [],
+      "title": "Sources"
+    },
+    "external_ids": {
+      "type": "object",
+      "default": {},
+      "title": "IDs externes par source"
+    }
+  },
+  "required": [
+    "name"
+  ],
+  "rls": {
+    "read": {},
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}

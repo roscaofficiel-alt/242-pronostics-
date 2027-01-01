@@ -1,0 +1,139 @@
+{
+  "name": "Coupon",
+  "type": "object",
+  "properties": {
+    "code": {
+      "type": "string",
+      "title": "Code unique"
+    },
+    "label": {
+      "type": "string",
+      "default": "",
+      "title": "Libell\u00e9"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "custom",
+        "daily",
+        "weekly",
+        "monthly",
+        "target_odds"
+      ],
+      "default": "custom",
+      "title": "Type"
+    },
+    "prediction_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "default": [],
+      "title": "Pr\u00e9dictions"
+    },
+    "selections": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      },
+      "default": [],
+      "title": "S\u00e9lections"
+    },
+    "min_confidence": {
+      "type": "number",
+      "title": "Confiance minimale"
+    },
+    "target_odds": {
+      "type": "number",
+      "title": "Cote cible"
+    },
+    "total_odds": {
+      "type": "number",
+      "title": "Cote totale"
+    },
+    "avg_confidence": {
+      "type": "number",
+      "title": "Confiance moyenne"
+    },
+    "period": {
+      "type": "string",
+      "default": "",
+      "title": "P\u00e9riode"
+    },
+    "created_by_id": {
+      "type": "string",
+      "default": "",
+      "title": "Cr\u00e9\u00e9 par"
+    },
+    "shared": {
+      "type": "boolean",
+      "default": false,
+      "title": "Partag\u00e9"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "saved",
+        "tracked",
+        "finished"
+      ],
+      "default": "draft",
+      "title": "Statut"
+    }
+  },
+  "required": [
+    "code",
+    "type"
+  ],
+  "rls": {
+    "read": {
+      "$or": [
+        {
+          "created_by_id": "{{user.id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "create": {
+      "$or": [
+        {
+          "created_by_id": "{{user.id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "update": {
+      "$or": [
+        {
+          "created_by_id": "{{user.id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "delete": {
+      "$or": [
+        {
+          "created_by_id": "{{user.id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    }
+  }
+}

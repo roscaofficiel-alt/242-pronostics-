@@ -1,0 +1,93 @@
+{
+  "name": "LabPrediction",
+  "type": "object",
+  "properties": {
+    "match_label": {
+      "type": "string",
+      "title": "Match"
+    },
+    "competition_name": {
+      "type": "string",
+      "default": "",
+      "title": "Comp\u00e9tition"
+    },
+    "market": {
+      "type": "string",
+      "title": "March\u00e9"
+    },
+    "pick": {
+      "type": "string",
+      "title": "S\u00e9lection"
+    },
+    "confidence": {
+      "type": "number",
+      "title": "Confiance"
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "default": [],
+      "title": "Sources"
+    },
+    "stats_used": {
+      "type": "object",
+      "default": {},
+      "title": "Donn\u00e9es utilis\u00e9es"
+    },
+    "engine_version": {
+      "type": "string",
+      "default": "1.0.0",
+      "title": "Version moteur"
+    },
+    "result": {
+      "type": "string",
+      "default": "",
+      "title": "R\u00e9sultat final"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "validated",
+        "not_validated"
+      ],
+      "default": "pending",
+      "title": "Statut"
+    },
+    "notes": {
+      "type": "string",
+      "default": "",
+      "title": "Notes"
+    }
+  },
+  "required": [
+    "match_label",
+    "market",
+    "pick",
+    "confidence"
+  ],
+  "rls": {
+    "read": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}

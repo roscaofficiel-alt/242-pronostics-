@@ -1,0 +1,138 @@
+{
+  "name": "Match",
+  "type": "object",
+  "properties": {
+    "competition_id": {
+      "type": "string",
+      "title": "Comp\u00e9tition"
+    },
+    "competition_name": {
+      "type": "string",
+      "default": "",
+      "title": "Nom comp\u00e9tition"
+    },
+    "home_team": {
+      "type": "string",
+      "title": "\u00c9quipe domicile"
+    },
+    "away_team": {
+      "type": "string",
+      "title": "\u00c9quipe ext\u00e9rieur"
+    },
+    "home_team_id": {
+      "type": "string",
+      "default": "",
+      "title": "ID \u00e9quipe domicile"
+    },
+    "away_team_id": {
+      "type": "string",
+      "default": "",
+      "title": "ID \u00e9quipe ext\u00e9rieur"
+    },
+    "home_logo": {
+      "type": "string",
+      "default": "",
+      "title": "Logo domicile"
+    },
+    "away_logo": {
+      "type": "string",
+      "default": "",
+      "title": "Logo ext\u00e9rieur"
+    },
+    "kickoff": {
+      "type": "string",
+      "format": "date-time",
+      "title": "Coup d'envoi"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "scheduled",
+        "live",
+        "finished",
+        "postponed",
+        "cancelled"
+      ],
+      "default": "scheduled",
+      "title": "Statut"
+    },
+    "home_score": {
+      "type": "number",
+      "title": "Score domicile"
+    },
+    "away_score": {
+      "type": "number",
+      "title": "Score ext\u00e9rieur"
+    },
+    "minute": {
+      "type": "number",
+      "title": "Minute"
+    },
+    "period": {
+      "type": "string",
+      "default": "",
+      "title": "P\u00e9riode"
+    },
+    "live_events": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      },
+      "default": [],
+      "title": "\u00c9v\u00e9nements live"
+    },
+    "stats": {
+      "type": "object",
+      "default": {},
+      "title": "Statistiques"
+    },
+    "source_id": {
+      "type": "string",
+      "default": "",
+      "title": "Source"
+    },
+    "source_name": {
+      "type": "string",
+      "default": "",
+      "title": "Nom source"
+    },
+    "last_update": {
+      "type": "string",
+      "format": "date-time",
+      "title": "Derni\u00e8re mise \u00e0 jour"
+    },
+    "external_id": {
+      "type": "string",
+      "default": "",
+      "title": "ID externe"
+    },
+    "odds": {
+      "type": "object",
+      "default": {},
+      "title": "Cotes (si fournies)"
+    }
+  },
+  "required": [
+    "home_team",
+    "away_team",
+    "kickoff"
+  ],
+  "rls": {
+    "read": {},
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}

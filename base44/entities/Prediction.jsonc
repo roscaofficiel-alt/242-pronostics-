@@ -1,0 +1,158 @@
+{
+  "name": "Prediction",
+  "type": "object",
+  "properties": {
+    "match_id": {
+      "type": "string",
+      "title": "Match"
+    },
+    "match_label": {
+      "type": "string",
+      "default": "",
+      "title": "Libell\u00e9 match"
+    },
+    "competition_name": {
+      "type": "string",
+      "default": "",
+      "title": "Comp\u00e9tition"
+    },
+    "kickoff": {
+      "type": "string",
+      "format": "date-time",
+      "title": "Coup d'envoi"
+    },
+    "market": {
+      "type": "string",
+      "title": "March\u00e9 (base)"
+    },
+    "pick": {
+      "type": "string",
+      "title": "S\u00e9lection (base)"
+    },
+    "safe_market": {
+      "type": "string",
+      "default": "",
+      "title": "March\u00e9 s\u00e9curis\u00e9"
+    },
+    "safe_pick": {
+      "type": "string",
+      "default": "",
+      "title": "S\u00e9lection s\u00e9curis\u00e9e"
+    },
+    "confidence": {
+      "type": "number",
+      "title": "Confiance estim\u00e9e (%)"
+    },
+    "data_quality": {
+      "type": "string",
+      "enum": [
+        "excellent",
+        "good",
+        "limited",
+        "insufficient"
+      ],
+      "default": "limited",
+      "title": "Qualit\u00e9 des donn\u00e9es"
+    },
+    "data_quality_score": {
+      "type": "number",
+      "default": 0,
+      "title": "Score qualit\u00e9"
+    },
+    "rationale": {
+      "type": "string",
+      "default": "",
+      "title": "Explication IA"
+    },
+    "stats_used": {
+      "type": "object",
+      "default": {},
+      "title": "Statistiques utilis\u00e9es"
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "default": [],
+      "title": "Sources"
+    },
+    "engine_version": {
+      "type": "string",
+      "default": "1.0.0",
+      "title": "Version du moteur"
+    },
+    "verifier_status": {
+      "type": "string",
+      "enum": [
+        "approved",
+        "rejected",
+        "pending"
+      ],
+      "default": "pending",
+      "title": "Statut v\u00e9rificateur"
+    },
+    "verifier_notes": {
+      "type": "string",
+      "default": "",
+      "title": "Notes v\u00e9rificateur"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "upcoming",
+        "live",
+        "pending",
+        "validated",
+        "not_validated",
+        "cancelled"
+      ],
+      "default": "upcoming",
+      "title": "Statut"
+    },
+    "result": {
+      "type": "string",
+      "default": "",
+      "title": "R\u00e9sultat final"
+    },
+    "locked": {
+      "type": "boolean",
+      "default": false,
+      "title": "Verrouill\u00e9e (match commenc\u00e9)"
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time",
+      "title": "Cr\u00e9\u00e9e le"
+    },
+    "experimental": {
+      "type": "boolean",
+      "default": false,
+      "title": "Exp\u00e9rimentale"
+    }
+  },
+  "required": [
+    "match_id",
+    "market",
+    "pick",
+    "confidence"
+  ],
+  "rls": {
+    "read": {},
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}

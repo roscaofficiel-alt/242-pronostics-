@@ -1,0 +1,130 @@
+{
+  "name": "Competition",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "title": "Nom"
+    },
+    "country": {
+      "type": "string",
+      "title": "Pays"
+    },
+    "region": {
+      "type": "string",
+      "enum": [
+        "europe",
+        "americas",
+        "africa",
+        "asia",
+        "world"
+      ],
+      "default": "europe",
+      "title": "R\u00e9gion"
+    },
+    "code": {
+      "type": "string",
+      "title": "Code"
+    },
+    "logo": {
+      "type": "string",
+      "default": "",
+      "title": "Logo"
+    },
+    "season": {
+      "type": "string",
+      "default": "",
+      "title": "Saison"
+    },
+    "available": {
+      "type": "boolean",
+      "default": false,
+      "title": "Disponible"
+    },
+    "source_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "default": [],
+      "title": "Sources fournissant cette comp\u00e9tition"
+    },
+    "avg_goals": {
+      "type": "number",
+      "title": "Moyenne de buts"
+    },
+    "home_goals_avg": {
+      "type": "number",
+      "title": "Buts domicile"
+    },
+    "away_goals_avg": {
+      "type": "number",
+      "title": "Buts ext\u00e9rieur"
+    },
+    "home_win_freq": {
+      "type": "number",
+      "title": "Fr\u00e9quence victoire domicile"
+    },
+    "draw_freq": {
+      "type": "number",
+      "title": "Fr\u00e9quence match nul"
+    },
+    "away_win_freq": {
+      "type": "number",
+      "title": "Fr\u00e9quence victoire ext\u00e9rieur"
+    },
+    "over_05_freq": {
+      "type": "number",
+      "title": "Plus de 0,5 but"
+    },
+    "over_15_freq": {
+      "type": "number",
+      "title": "Plus de 1,5 buts"
+    },
+    "over_25_freq": {
+      "type": "number",
+      "title": "Plus de 2,5 buts"
+    },
+    "over_35_freq": {
+      "type": "number",
+      "title": "Plus de 3,5 buts"
+    },
+    "btts_freq": {
+      "type": "number",
+      "title": "Les deux \u00e9quipes marquent"
+    },
+    "sample_size": {
+      "type": "number",
+      "default": 0,
+      "title": "Taille \u00e9chantillon"
+    },
+    "last_profile_update": {
+      "type": "string",
+      "format": "date-time",
+      "title": "Dernier calcul du profil"
+    }
+  },
+  "required": [
+    "name",
+    "country",
+    "code"
+  ],
+  "rls": {
+    "read": {},
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}

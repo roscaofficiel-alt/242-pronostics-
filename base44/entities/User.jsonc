@@ -1,0 +1,41 @@
+{
+  "name": "User",
+  "type": "object",
+  "properties": {
+    "role": {
+      "type": "string",
+      "enum": [
+        "admin",
+        "user"
+      ],
+      "default": "user",
+      "title": "R\u00f4le"
+    },
+    "preferred_markets": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "default": [],
+      "title": "March\u00e9s pr\u00e9f\u00e9r\u00e9s"
+    },
+    "preferred_competitions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "default": [],
+      "title": "Comp\u00e9titions pr\u00e9f\u00e9r\u00e9es"
+    },
+    "language": {
+      "type": "string",
+      "default": "fr",
+      "title": "Langue"
+    },
+    "notifications_enabled": {
+      "type": "boolean",
+      "default": true,
+      "title": "Notifications activ\u00e9es"
+    }
+  }
+}
