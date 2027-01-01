@@ -3,7 +3,7 @@ import { Radar, Wand2, Ticket, Radio, ShieldAlert, TrendingUp } from 'lucide-rea
 
 export default function Home() {
   const cards = [
-    { to: '/surveille', title: 'ROSCA SURVEILLE', desc: 'Conditions statistiques intéressantes détectées automatiquement.', icon: Radar, accent: 'from-emerald-400/20 to-teal-600/10', iconColor: 'text-emerald-300' },
+    { to: '/surveille', title: 'ROSCA SURVEILLE', desc: 'Conditions statistiques intéressantes détectées automatiquement.', icon: Radar, accent: 'from-red-500/20 to-red-700/10', iconColor: 'text-red-300' },
     { to: '/generateur', title: 'Générateur de coupons', desc: 'Construisez des coupons selon votre cote cible et confiance minimale.', icon: Wand2, accent: 'from-violet-400/20 to-indigo-600/10', iconColor: 'text-violet-300' },
     { to: '/coupons', title: 'Coupons quotidiens', desc: 'Sélections quotidiennes, hebdomadaires et mensuelles.', icon: Ticket, accent: 'from-amber-400/20 to-orange-600/10', iconColor: 'text-amber-300' },
     { to: '/live', title: 'Matchs en direct', desc: 'Suivi live avec score, minute et événements (selon source).', icon: Radio, accent: 'from-rose-400/20 to-pink-600/10', iconColor: 'text-rose-300' },
@@ -15,17 +15,17 @@ export default function Home() {
       <section className="relative overflow-hidden rounded-3xl border border-slate-800 bg-gradient-to-br from-slate-900 via-slate-900 to-emerald-950/30 p-8 sm:p-10">
         <div className="absolute -right-16 -top-16 w-64 h-64 bg-emerald-500/10 rounded-full blur-3xl" />
         <div className="relative">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-300 text-xs font-semibold mb-4">
-            <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" /> Données réelles · Moteur statistique v1.0
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-red-500/10 border border-red-500/20 text-red-300 text-xs font-semibold mb-4">
+            <span className="w-1.5 h-1.5 rounded-full bg-red-500 animate-pulse" /> Données réelles · Moteur statistique v1.0
           </div>
           <h1 className="text-3xl sm:text-4xl font-black tracking-tight leading-tight">
-            Analyse & prédiction football<br /><span className="text-emerald-400">propulsée par la donnée.</span>
+            Analyse & prédiction football<br /><span className="text-red-400">propulsée par la donnée.</span>
           </h1>
           <p className="text-slate-400 mt-3 max-w-xl text-sm sm:text-base">
-            ROSCA PRONO 2 compare objectivement les marchés, estime une confiance statistique et refuse toute prédiction insuffisamment soutenue. Aucune donnée n'est inventée.
+            242 Pronostics analyse les matchs à partir de données disponibles, compare les marchés et écarte les sélections qui ne sont pas suffisamment étayées. Aucune statistique ni prédiction ne doit être inventée.
           </p>
           <div className="flex flex-wrap gap-3 mt-6">
-            <Link to="/surveille" className="px-5 py-2.5 rounded-xl bg-emerald-500 text-slate-950 font-semibold text-sm hover:bg-emerald-400 transition-colors">Lancer l'analyse</Link>
+            <Link to="/surveille" className="px-5 py-2.5 rounded-xl bg-red-600 text-white font-semibold text-sm hover:bg-red-500 transition-colors">Lancer l'analyse</Link>
             <Link to="/a-propos" className="px-5 py-2.5 rounded-xl border border-slate-700 text-slate-200 font-semibold text-sm hover:bg-slate-800 transition-colors">En savoir plus</Link>
           </div>
         </div>
@@ -61,7 +61,7 @@ export default function Home() {
 
       <section className="grid grid-cols-3 gap-3">
         <div className="rounded-2xl border border-slate-800 bg-slate-900/40 p-4 text-center">
-          <TrendingUp className="mx-auto text-emerald-400 mb-2" size={20} />
+          <TrendingUp className="mx-auto text-red-400 mb-2" size={20} />
           <div className="text-2xl font-black">0</div>
           <div className="text-[11px] text-slate-500 uppercase tracking-wider">Prédictions validées</div>
         </div>

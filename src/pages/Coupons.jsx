@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { base44 } from '@/api/base44Client';
-import { Ticket, AlertCircle, Share2, Save } from 'lucide-react';
+import { Ticket, AlertCircle, Share2 } from 'lucide-react';
 
 const couponTypes = [
   { key: 'daily', label: 'Quotidien', desc: '~15-20 matchs · cote cible ~150-250' },

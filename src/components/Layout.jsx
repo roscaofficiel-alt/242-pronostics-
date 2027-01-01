@@ -45,7 +45,7 @@ export default function Layout() {
           className={({ isActive }) =>
             `flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-medium transition-all ${
               isActive
-                ? 'bg-emerald-500/15 text-emerald-300 shadow-[inset_0_0_0_1px] shadow-emerald-500/20'
+                ? 'bg-red-500/15 text-red-300 shadow-[inset_0_0_0_1px] shadow-red-500/20'
                 : 'text-slate-400 hover:text-slate-100 hover:bg-slate-800/60'
             }`
           }
@@ -84,10 +84,10 @@ export default function Layout() {
       {/* Desktop sidebar */}
       <aside className="hidden lg:flex fixed inset-y-0 left-0 w-64 flex-col border-r border-slate-800/80 bg-slate-900/40 backdrop-blur-xl p-4">
         <div className="flex items-center gap-2 px-2 py-4">
-          <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-emerald-400 to-teal-600 flex items-center justify-center font-black text-slate-950 text-lg">R</div>
+          <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-red-500 to-red-700 flex items-center justify-center font-black text-slate-950 text-lg">R</div>
           <div>
-            <div className="font-bold tracking-tight leading-none">ROSCA PRONO</div>
-            <div className="text-[10px] text-emerald-400 font-semibold tracking-widest">2 · ANALYSE</div>
+            <div className="font-bold tracking-tight leading-none">242 PRONOSTICS</div>
+            <div className="text-[10px] text-emerald-400 font-semibold tracking-widest">FOOTBALL · ANALYSE</div>
           </div>
         </div>
         <div className="flex-1 overflow-y-auto mt-2">
@@ -104,8 +104,8 @@ export default function Layout() {
       {/* Mobile top bar */}
       <header className="lg:hidden sticky top-0 z-40 flex items-center justify-between px-4 h-14 border-b border-slate-800 bg-slate-950/90 backdrop-blur-xl">
         <div className="flex items-center gap-2">
-          <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-emerald-400 to-teal-600 flex items-center justify-center font-black text-slate-950">R</div>
-          <span className="font-bold tracking-tight">ROSCA PRONO 2</span>
+          <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-red-500 to-red-700 flex items-center justify-center font-black text-slate-950">R</div>
+          <span className="font-bold tracking-tight">242 PRONOSTICS 2</span>
         </div>
         <div className="flex items-center gap-1">
           <button className="p-2 text-slate-400 hover:text-slate-100"><Bell size={18} /></button>
@@ -120,8 +120,8 @@ export default function Layout() {
           <div className="absolute inset-y-0 left-0 w-72 max-w-[80%] bg-slate-900 border-r border-slate-800 p-4 flex flex-col animate-[slideIn_0.2s_ease-out]">
             <div className="flex items-center justify-between mb-4">
               <div className="flex items-center gap-2">
-                <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-emerald-400 to-teal-600 flex items-center justify-center font-black text-slate-950">R</div>
-                <span className="font-bold">ROSCA PRONO 2</span>
+                <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-red-500 to-red-700 flex items-center justify-center font-black text-slate-950">R</div>
+                <span className="font-bold">242 PRONOSTICS 2</span>
               </div>
               <button onClick={() => setOpen(false)} className="p-2 text-slate-400"><X size={20} /></button>
             </div>

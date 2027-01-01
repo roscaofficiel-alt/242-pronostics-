@@ -1,4 +1,3 @@
-import { Link } from 'react-router-dom';
 import { UserCircle, Settings, Bell, Lock, Trophy, LogOut } from 'lucide-react';
 import { useAuth } from '@/lib/AuthContext';
 import { useNavigate } from 'react-router-dom';
