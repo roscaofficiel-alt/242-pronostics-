@@ -59,14 +59,14 @@ export default function ForgotPassword() {
               />
             </div>
           </div>
-          <Button type="submit" className="w-full h-12 font-medium" disabled={loading}>
+          <Button type="submit" className="w-full h-12 font-medium" disabled={true}>
             {loading ? (
               <>
                 <Loader2 className="w-4 h-4 mr-2 animate-spin" />
                 Envoi...
               </>
             ) : (
-              "Récupération indisponible"
+              "Non disponible pour le moment"
             )}
           </Button>
         </form>

@@ -16,7 +16,7 @@ export default function Home() {
         <div className="absolute -right-16 -top-16 w-64 h-64 bg-emerald-500/10 rounded-full blur-3xl" />
         <div className="relative">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-red-500/10 border border-red-500/20 text-red-300 text-xs font-semibold mb-4">
-            <span className="w-1.5 h-1.5 rounded-full bg-red-500 animate-pulse" /> Données réelles · Moteur statistique v1.0
+            <span className="w-1.5 h-1.5 rounded-full bg-red-500 animate-pulse" /> Moteur statistique v1.0 · Sources à connecter
           </div>
           <h1 className="text-3xl sm:text-4xl font-black tracking-tight leading-tight">
             Analyse & prédiction football<br /><span className="text-red-400">propulsée par la donnée.</span>
