@@ -26,6 +26,7 @@ import MySpace from '@/pages/MySpace';
 import About from '@/pages/About';
 import Admin from '@/pages/Admin';
 import Lab from '@/pages/Lab';
+import Preview from '@/pages/Preview';
 
 const AuthenticatedApp = () => {
   const { isLoadingAuth, isLoadingPublicSettings, authError, navigateToLogin } = useAuth();
@@ -49,6 +50,9 @@ const AuthenticatedApp = () => {
 
   return (
     <Routes>
+      {/* Public read-only preview: no account required */}
+      <Route path="/apercu" element={<Preview />} />
+
       {/* Auth routes */}
       <Route path="/login" element={<Login />} />
       <Route path="/register" element={<Register />} />
